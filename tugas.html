@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    // 1. Cetak bintang
+console.log("Cetak Bintang:");
+const patterns = [1, 2, 1, 2, 3];
+for (let i = 0; i < patterns.length; i++) {
+  let stars = '';
+  for (let j = 0; j < patterns[i]; j++) {
+    stars += '*';
+  }
+  console.log(stars);
+}
+
+// 2. Enkripsi
+console.log("\nEnkripsi 'apel':");
+function encrypt(word) {
+  let encrypted = '';
+  for (let i = 0; i < word.length; i++) {
+    let charCode = word.charCodeAt(i);
+    encrypted += String.fromCharCode(charCode + 1);
+  }
+  return encrypted;
+}
+
+console.log(encrypt('apel')); // "bqfm"
+</script>
+</body>
+</html>
